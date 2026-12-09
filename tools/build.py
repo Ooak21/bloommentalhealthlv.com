@@ -45,7 +45,7 @@ ADDR_ONE = f'{P["street"]}, {P["city"]}, {P["region"]} {P["zip"]}'
 def org():
     return {
         "@context": "https://schema.org", "@type": ["MedicalClinic", "MedicalBusiness"], "@id": ORG_ID,
-        "name": P["name"], "url": SITE + "/", "logo": SITE + "/assets/logo.png", "image": SITE + "/assets/share.jpg",
+        "name": P["name"], "url": SITE + "/",
         "description": "Outpatient psychiatric care in Las Vegas, Nevada for children, adolescents, adults and older adults: psychiatric evaluations, medication management, therapy, substance use care and telehealth.",
         "telephone": P["phone_e164"], "faxNumber": P["fax_e164"], "email": P["email"],
         "address": {"@type": "PostalAddress", "streetAddress": P["street"], "addressLocality": P["city"], "addressRegion": P["region"], "postalCode": P["zip"], "addressCountry": P["country"]},
@@ -99,7 +99,7 @@ def asset_ver(name):
         _VER[name] = hashlib.sha256(open(os.path.join(ROOT, "assets", name), "rb").read()).hexdigest()[:10]
     return _VER[name]
 
-def page(path, title, desc, body, ld, og_image="/assets/share.jpg", noindex=False):
+def page(path, title, desc, body, ld, noindex=False):
     here = "/" + path.strip("/").split("/")[0] + "/" if path != "/" else "/"
     links = "\n".join(f'    <li><a href="{u}"{" aria-current=\"page\"" if u == here else ""}>{n}</a></li>' for u, n in NAV)
     lds = "\n".join(f'<script type="application/ld+json">{json.dumps(clean(x), ensure_ascii=False, separators=(",", ":"))}</script>' for x in ld)
@@ -115,7 +115,7 @@ def page(path, title, desc, body, ld, og_image="/assets/share.jpg", noindex=Fals
 <meta name="description" content="{E(desc)}">
 {robots}
 <link rel="canonical" href="{SITE}{path}">
-<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="icon" href="data:,">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{P["name"]}">
@@ -123,15 +123,9 @@ def page(path, title, desc, body, ld, og_image="/assets/share.jpg", noindex=Fals
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{SITE}{path}">
-<meta property="og:image" content="{SITE}{og_image}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="Bloom Mental Health, psychiatric care in Las Vegas">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{E(title)}">
 <meta name="twitter:description" content="{E(desc)}">
-<meta name="twitter:image" content="{SITE}{og_image}">
 <meta name="geo.region" content="US-NV">
 <meta name="geo.placename" content="Las Vegas">
 <link rel="alternate" type="text/plain" title="LLM brief (llms.txt)" href="/llms.txt">
@@ -152,7 +146,7 @@ def page(path, title, desc, body, ld, og_image="/assets/share.jpg", noindex=Fals
 <canvas id="water" aria-hidden="true"></canvas>
 
 <header class="nav" id="nav">
-  <a class="brand" href="/"><img src="/assets/water/bloom-logo-light.webp" alt="Bloom Mental Health" width="644" height="254"></a>
+  <a class="brand wordmark notrans" href="/" aria-label="Bloom Mental Health" translate="no"><span class="wordmark-name">Bloom</span><span class="wordmark-line">Mental Health</span></a>
   <ul class="links">
 {links}
   </ul>
@@ -170,7 +164,7 @@ def page(path, title, desc, body, ld, og_image="/assets/share.jpg", noindex=Fals
 <footer>
   <div class="foot-grid">
     <div>
-      <a class="foot-logo" href="/"><img src="/assets/water/bloom-logo-light.webp" alt="Bloom Mental Health" width="644" height="254" loading="lazy"></a>
+      <a class="foot-logo wordmark notrans" href="/" aria-label="Bloom Mental Health" translate="no"><span class="wordmark-name">Bloom</span><span class="wordmark-line">Mental Health</span></a>
       <p class="body">Our goal is to create a safe and welcoming space where individuals feel heard, understood, and empowered throughout their journey to better mental health.</p>
       <p class="crisis" style="margin-top:22px">In crisis? Call or text <strong>988</strong> (Suicide and Crisis Lifeline) or call <strong>911</strong>. Bloom is an outpatient practice, not an emergency service.</p>
     </div>
@@ -383,7 +377,6 @@ def home():
     body = f'''  <!-- 1. Hero: Isaac's waterfall -->
   <section class="hero" id="top">
     <div class="falls" id="falls" aria-hidden="true">
-      <img class="mark" id="mark" src="/assets/water/lotus-mark.webp" alt="">
       <video id="loop" muted loop playsinline preload="auto" src="/assets/water/loop.mp4"></video>
       <video id="intro" muted autoplay playsinline preload="auto" src="/assets/water/intro.mp4"></video>
     </div>

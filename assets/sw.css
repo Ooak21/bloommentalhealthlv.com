@@ -32,9 +32,9 @@ a{color:inherit}
   transition:background .5s, backdrop-filter .5s, padding .5s;
 }
 .nav.solid{background:rgba(0,0,0,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-block:calc(14px + env(safe-area-inset-top,0px)) 14px;border-bottom:1px solid var(--hair)}
-.brand{font-family:var(--display);font-size:26px;letter-spacing:.01em;text-decoration:none;white-space:nowrap}
-.brand i{font-weight:300;color:var(--water-soft)}
-.brand img{display:block;height:52px;width:auto}
+.wordmark{display:inline-flex;flex-direction:column;align-items:flex-start;gap:4px;line-height:1;text-decoration:none;white-space:nowrap}
+.wordmark-name{font-family:var(--display);font-size:36px;font-weight:500;letter-spacing:.03em}
+.wordmark-line{font-family:var(--body);font-size:11px;font-weight:600;letter-spacing:.16em}
 .links{display:flex;gap:34px;list-style:none;margin:0;padding:0}
 .links a{text-decoration:none;font-size:13px;letter-spacing:.08em;color:var(--water-soft);transition:color .2s}
 .links a:hover,.links a[aria-current]{color:var(--water)}
@@ -57,17 +57,6 @@ a{color:inherit}
 }
 .falls{isolation:isolate}
 .falls video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .01s;mix-blend-mode:screen}
-/* the Bloom flower sits behind the falling water and is uncovered as the water pours down */
-.mark{
-  --rv:0;
-  position:absolute;right:9vw;top:50%;transform:translateY(-46%);
-  height:min(66vh,640px);width:auto;max-width:none;pointer-events:none;
-  opacity:0;filter:saturate(.8) blur(.3px);
-  transition:opacity 1.4s cubic-bezier(.2,.7,.2,1);
-  -webkit-mask-image:linear-gradient(180deg,#000 calc(var(--rv) * 100% - 18%),transparent calc(var(--rv) * 100%));
-          mask-image:linear-gradient(180deg,#000 calc(var(--rv) * 100% - 18%),transparent calc(var(--rv) * 100%));
-}
-.mark.shown{opacity:.3}
 #loop{opacity:0}
 .falls.looping #loop{opacity:1}
 .falls.looping #intro{opacity:0}
@@ -158,8 +147,8 @@ p{margin:0}
 /* ---------- footer ---------- */
 footer{position:relative;z-index:1;background:rgba(0,0,0,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--hair);padding:80px var(--gutter) calc(34px + env(safe-area-inset-bottom,0px))}
 .foot-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:50px}
-.foot-logo{display:inline-block}
-.foot-logo img{display:block;height:clamp(76px,7vw,100px);width:auto;max-width:100%}
+.foot-logo .wordmark-name{font-size:48px}
+.foot-logo .wordmark-line{font-size:13px}
 .foot-grid .body{margin-top:20px;font-size:15px;max-width:40ch}
 .foot-grid h4{margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--mist)}
 .foot-grid address{font-style:normal;color:var(--water-soft);font-weight:300;font-size:15px;line-height:1.9}
@@ -295,8 +284,6 @@ section.band.band-tight{padding-top:clamp(20px,5vh,60px)}
 }
 @media (max-width:760px){
   .falls::after{background:linear-gradient(180deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,.6) 100%)}
-  .mark{right:auto;left:50%;transform:translate(-50%,-44%);height:min(50vh,420px)}
-  .mark.shown{opacity:.18}
   .panes{grid-template-columns:minmax(0,1fr)}
   .pane{min-height:0}
   .svc{grid-template-columns:minmax(0,1fr);gap:16px}

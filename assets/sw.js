@@ -1,57 +1,20 @@
 /* Bloom Mental Health · "Still Water" behaviour by Isaac: the waterfall pour, the water surface, the fountain lens and the water sound.
    Multi-page version: every page is still a place on the water, and following a link glides you to it. */
-/* ---------- hero video: pour in once, then loop; the flower is uncovered as the water falls ---------- */
+/* ---------- hero video: pour in once, then loop ---------- */
 (() => {
-  if (!document.getElementById("falls")) return;
   const wrap = document.getElementById('falls');
+  if (!wrap) return;
   const intro = document.getElementById('intro');
   const loop = document.getElementById('loop');
-  const mark = document.getElementById('mark');
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let revealed = false;
-  const setRv = v => mark.style.setProperty('--rv', v.toFixed(3));
-  function uncover(){ revealed = true; setRv(1.3); mark.classList.add('shown'); }
-  // where the front of the pouring water is, measured from the intro clip frame by frame (30 fps)
-  const FRONT = [0.122, 0.133, 0.144, 0.144, 0.156, 0.172, 0.2, 0.211, 0.222, 0.222, 0.239, 0.256, 0.283, 0.3, 0.317, 0.317, 0.328, 0.35, 0.378, 0.4, 0.417, 0.417, 0.433, 0.45, 0.489, 0.506, 0.528, 0.528, 0.544, 0.567, 0.606, 0.628, 0.65, 0.65, 0.672, 0.689, 0.739, 0.756, 0.783, 0.783, 0.806, 0.828, 0.878, 0.906, 0.933, 0.933, 0.961, 0.978, 0.989, 0.994, 1.0, 1.0, 1.0, 1.0];
-  function frontAt(t){
-    const f = t * 30, i = Math.floor(f);
-    if (i >= FRONT.length - 1) return 1;
-    return FRONT[i] + (FRONT[i + 1] - FRONT[i]) * (f - i);
-  }
-  function follow(){
-    if (revealed) return;
-    const h = wrap.getBoundingClientRect(), m = mark.getBoundingClientRect();
-    // the clip is cropped to cover the hero, so map its height onto the screen the same way
-    const scale = Math.max(h.width / 1280, h.height / 720), shownH = 720 * scale, offY = (h.height - shownH) / 2;
-    const frontY = h.top + offY + frontAt(intro.currentTime) * shownH;
-    const rv = (frontY - m.top) / Math.max(1, m.height);   // the flower is uncovered only where the water has passed
-    setRv(Math.max(0, rv));
-    if (rv > 0.02) mark.classList.add('shown');
-    if (intro.currentTime * 30 >= FRONT.length - 1 && rv >= 1){ uncover(); return; }
-    requestAnimationFrame(follow);
-  }
-  // if the video can't play, pour the flower in on a timer instead
-  function fallback(){
-    if (revealed) return;
-    const t0 = performance.now();
-    mark.classList.add('shown');
-    (function step(){
-      const k = Math.min(1, (performance.now() - t0) / 1700);
-      setRv(k * 1.3);
-      if (k < 1) requestAnimationFrame(step); else uncover();
-    })();
-  }
   const toLoop = () => {
     if (wrap.classList.contains('looping')) return;
     loop.currentTime = 0;
     loop.play().catch(() => {});
     wrap.classList.add('looping');
-    uncover();
   };
-  if (reduce) uncover();
   intro.addEventListener('ended', toLoop);
-  intro.addEventListener('error', () => { fallback(); toLoop(); });
-  intro.play().then(() => { if (!revealed) requestAnimationFrame(follow); }).catch(() => { fallback(); toLoop(); });
+  intro.addEventListener('error', toLoop);
+  intro.play().catch(toLoop);
 })();
 /* ---------- nav + reveals ---------- */
 (() => {
