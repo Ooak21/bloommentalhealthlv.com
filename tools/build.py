@@ -110,7 +110,7 @@ def page(path, title, desc, body, ld, og_image="/assets/share.jpg", noindex=Fals
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{E(title)}</title>
-<script>try{{if(localStorage.getItem("bloom_lang")==="es"){{var h=document.documentElement;h.classList.add("es-wait");setTimeout(function(){{h.classList.remove("es-wait")}},3000)}}}}catch(e){{}}</script>
+<script>try{{if(sessionStorage.getItem("bloom_lang")==="es"){{var h=document.documentElement;h.classList.add("es-wait");setTimeout(function(){{h.classList.remove("es-wait")}},3000)}}}}catch(e){{}}</script>
 <style>html.es-wait body{{opacity:0}}</style>
 <meta name="description" content="{E(desc)}">
 {robots}

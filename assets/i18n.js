@@ -1,6 +1,6 @@
 /* Bloom Mental Health · English / Español (2026-10-16, Michelle: "Is there a button to translate the words in Spanish?").
    Same approach as Vitality: one button in the header flips the page, its forms and the chat between English and Spanish
-   in place, and the choice follows the visitor from page to page. The Spanish lives in assets/es.js (built from
+   in place, and the choice follows the visitor from page to page in this tab. New visits start in English. The Spanish lives in assets/es.js (built from
    tools/content_es.py) and only loads for visitors who pick it. Text is matched on the exact English string, one text
    node at a time; anything without a Spanish line stays English (window.__bloomMiss lists it). Elements marked
    class="notrans" or translate="no" are never touched (chat messages, typed text). */
@@ -11,7 +11,7 @@
   var ES_SRC = (me && me.getAttribute('data-es')) || '/assets/es.js';
   var path = location.pathname;
   var lang = 'en';
-  try { lang = localStorage.getItem(KEY) === 'es' ? 'es' : 'en'; } catch (_) {}
+  try { lang = sessionStorage.getItem(KEY) === 'es' ? 'es' : 'en'; } catch (_) {}
   window.bloomLang = lang;
 
   var ES = null, loading = null, mo = null;
@@ -138,7 +138,7 @@
   function set(next) {
     if (next === lang || (next !== 'es' && next !== 'en')) return;
     lang = next;
-    try { localStorage.setItem(KEY, lang); } catch (_) {}
+    try { sessionStorage.setItem(KEY, lang); } catch (_) {}
     try { if (typeof gtag === 'function') gtag('event', 'language_switch', { language: lang }); } catch (_) {}
     if (lang === 'es') load().then(function () { if (lang === 'es') { toSpanish(); announce(); } }, function () { lang = 'en'; announce(); });
     else { toEnglish(); announce(); }
