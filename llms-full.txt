@@ -1,5 +1,5 @@
 # Bloom Mental Health · full site text
-> Generated 2026-10-17 from the live pages by tools/build.py. Source of truth: https://bloommentalhealthlv.com
+> Generated 2026-12-09 from the live pages by tools/build.py. Source of truth: https://bloommentalhealthlv.com
 
 
 ---
@@ -114,17 +114,6 @@ Bipolar disorder
 ADHD
 Languages: English · Spanish  ·  Read bio →
 
-## Christopher Hansen
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with a background in long-term care and complex psychiatric conditions, and a particular interest in LGBTQ+ affirming care.
-
-Care across the lifespan
-Serious mental illness
-Schizophrenia
-LGBTQ+ affirming care
-Languages: English  ·  Read bio →
-
 ## Brenda Ortiz
 MSN, APRN, PMHNP-BC
 
@@ -135,17 +124,6 @@ Culturally responsive care
 Spanish-language care
 Complex medical and emotional needs
 Languages: English · Spanish  ·  Read bio →
-
-## Heley Vannessa Erdao Bayot
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with nearly a decade in nursing, focused on children, adolescents, autism and ADHD, with family-centered care.
-
-Children and adolescents
-Autism
-ADHD
-Anxiety
-Languages: English  ·  Read bio →
 
 DF
 
@@ -159,13 +137,6 @@ Pediatric patients
 Substance use
 LGBTQ+ affirming care
 Languages: English  ·  Read bio →
-
-## Kanittha Thanangamsuwan
-MSN, APRN, PMHNP-BC
-
-Board-certified Psychiatric Mental Health Nurse Practitioner at Bloom Mental Health. Full bio coming soon.
-
-View profile →
 
 Insurance & Pricing
 
@@ -239,7 +210,7 @@ Our Providers
 
 ## A team that believes in meeting people where they are
 
-Six board-certified psychiatric mental health nurse practitioners, several of them nursing educators, with backgrounds in critical care, long-term care, pediatrics and substance use treatment.
+Three board-certified psychiatric mental health nurse practitioners, several of them nursing educators, with backgrounds in critical care, pediatrics and substance use treatment.
 Meet the Team
 
 A desert lake under willow branches
@@ -276,17 +247,6 @@ Bipolar disorder
 ADHD
 Languages: English · Spanish  ·  Read bio →
 
-## Christopher Hansen
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with a background in long-term care and complex psychiatric conditions, and a particular interest in LGBTQ+ affirming care.
-
-Care across the lifespan
-Serious mental illness
-Schizophrenia
-LGBTQ+ affirming care
-Languages: English  ·  Read bio →
-
 ## Brenda Ortiz
 MSN, APRN, PMHNP-BC
 
@@ -297,17 +257,6 @@ Culturally responsive care
 Spanish-language care
 Complex medical and emotional needs
 Languages: English · Spanish  ·  Read bio →
-
-## Heley Vannessa Erdao Bayot
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with nearly a decade in nursing, focused on children, adolescents, autism and ADHD, with family-centered care.
-
-Children and adolescents
-Autism
-ADHD
-Anxiety
-Languages: English  ·  Read bio →
 
 DF
 
@@ -321,13 +270,6 @@ Pediatric patients
 Substance use
 LGBTQ+ affirming care
 Languages: English  ·  Read bio →
-
-## Kanittha Thanangamsuwan
-MSN, APRN, PMHNP-BC
-
-Board-certified Psychiatric Mental Health Nurse Practitioner at Bloom Mental Health. Full bio coming soon.
-
-View profile →
 
 Your First Step
 
@@ -399,49 +341,6 @@ Request Appointment
 
 ---
 
-# Christopher Hansen, MSN, APRN, PMHNP-BC | Bloom Mental Health, Las Vegas
-URL: https://bloommentalhealthlv.com/providers/christopher-hansen/
-
-Home / Providers / Christopher Hansen
-
-MSN, APRN, PMHNP-BC
-
-## Christopher Hansen
-
-Psychiatric Mental Health Nurse Practitioner
-Request Appointment
-
-Christopher HansenMSN, APRN, PMHNP-BC
-Areas of focus
-Care across the lifespan
-Serious mental illness
-Schizophrenia
-LGBTQ+ affirming care
-Patient education
-LanguagesEnglish
-NPI1386344976
-
-## Meet Christopher
-
-Christopher Hansen is a board-certified Psychiatric Mental Health Nurse Practitioner with a diverse background in nursing and behavioral healthcare. He began his nursing career in 2021, gaining extensive experience in long-term care and working with individuals living with complex psychiatric conditions, including schizophrenia and other serious mental health disorders.
-
-As a PMHNP-BC, Christopher provides psychiatric care across the lifespan and is passionate about delivering individualized, compassionate, and inclusive mental health services. He has a particular interest in supporting members of the LGBTQ+ community and strives to create a welcoming, affirming, and judgment-free environment where every patient feels respected and comfortable being themselves.
-
-Christopher is also passionate about patient education and believes that understanding one's mental health is an important part of treatment. He takes the time to help patients better understand their diagnoses, medications, treatment options, and overall wellness so they can feel informed and actively involved in decisions about their care.
-
-His commitment to mental health extends beyond the clinical setting through his involvement with nonprofit organizations and community outreach initiatives. Christopher believes in meeting people where they are, helping bridge gaps in mental healthcare, and connecting underserved individuals with the support and resources they need.
-
-Above all, Christopher strives to ensure that each patient is treated as an individual, not simply a diagnosis, and receives care that reflects their unique needs, experiences, identity, and goals.
-
-Your First Step
-
-## Begin your journey toward emotional wellness today
-
-We are accepting new patients, in person in Las Vegas and by telehealth. Flexible times, including early mornings, evenings, Saturdays and Sundays.
-Request Appointment
-
----
-
 # Brenda Ortiz, MSN, APRN, PMHNP-BC | Bloom Mental Health, Las Vegas
 URL: https://bloommentalhealthlv.com/providers/brenda-ortiz/
 
@@ -474,55 +373,6 @@ Her commitment to healthcare extends beyond the clinical setting. Brenda works w
 Brenda is also passionate about education and has experience teaching and mentoring nursing students throughout her career. She strives to empower both her patients and future healthcare professionals through education, compassion, and understanding.
 
 Above all, Brenda believes in meeting patients where they are and creating a welcoming, respectful, and judgment-free environment where every individual feels heard, valued, and actively involved in their care.
-
-Your First Step
-
-## Begin your journey toward emotional wellness today
-
-We are accepting new patients, in person in Las Vegas and by telehealth. Flexible times, including early mornings, evenings, Saturdays and Sundays.
-Request Appointment
-
----
-
-# Heley Vannessa Erdao Bayot, MSN, APRN, PMHNP-BC | Bloom Mental Health, Las Vegas
-URL: https://bloommentalhealthlv.com/providers/heley-bayot/
-
-Home / Providers / Heley Vannessa Erdao Bayot
-
-MSN, APRN, PMHNP-BC
-
-## Heley Vannessa Erdao Bayot
-
-Psychiatric Mental Health Nurse Practitioner
-Request Appointment
-
-Heley Vannessa Erdao BayotMSN, APRN, PMHNP-BC
-Areas of focus
-Children and adolescents
-Autism
-ADHD
-Anxiety
-Depression
-Family-centered care
-LanguagesEnglish
-NPI1437040615
-
-## Meet Heley
-
-Heley Vannessa Erdao Bayot is a board-certified Psychiatric Mental Health Nurse Practitioner with an extensive nursing background spanning nearly a decade. She began her nursing career in 2016 and spent much of her clinical career in critical care as an ICU nurse, developing a strong foundation in caring for patients with complex medical and emotional needs.
-
-As a PMHNP-BC, Heley provides psychiatric care across the lifespan, with a special interest in working with children, adolescents, and individuals with developmental and behavioral health needs. Her areas of focus include autism spectrum disorder, ADHD, anxiety, depression, and other psychiatric conditions affecting children and adults.
-
-In addition to her clinical practice, Heley has dedicated many years to nursing education, teaching and mentoring nursing students as they develop their clinical knowledge, skills, and confidence.
-
-Heley believes in providing compassionate, individualized, and family-centered care. She strives to create a supportive environment where patients and families feel heard, respected, and actively involved in their treatment.
-
-## Care Heley provides
-
-ADHD Evaluation & Treatment
-Anxiety & Depression Treatment
-Child & Adolescent Mental Health
-Autism
 
 Your First Step
 
@@ -573,37 +423,6 @@ Above all, Daniel believes that every patient's journey is unique. He is committ
 
 Child & Adolescent Mental Health
 Substance Use & MAT
-
-Your First Step
-
-## Begin your journey toward emotional wellness today
-
-We are accepting new patients, in person in Las Vegas and by telehealth. Flexible times, including early mornings, evenings, Saturdays and Sundays.
-Request Appointment
-
----
-
-# Kanittha Thanangamsuwan, MSN, APRN, PMHNP-BC | Bloom Mental Health, Las Vegas
-URL: https://bloommentalhealthlv.com/providers/kanittha-thanangamsuwan/
-
-Home / Providers / Kanittha Thanangamsuwan
-
-MSN, APRN, PMHNP-BC
-
-## Kanittha Thanangamsuwan
-
-Psychiatric Mental Health Nurse Practitioner
-Request Appointment
-
-Kanittha ThanangamsuwanMSN, APRN, PMHNP-BC
-
-NPI1831044650
-
-## Meet Kanittha
-
-Kanittha Thanangamsuwan, MSN, APRN, PMHNP-BC, is a board-certified Psychiatric Mental Health Nurse Practitioner at Bloom Mental Health in Las Vegas.
-
-A full biography is coming soon. To ask about scheduling with Kanittha, call the office or request an appointment online.
 
 Your First Step
 
@@ -742,17 +561,6 @@ Bipolar disorder
 ADHD
 Languages: English · Spanish  ·  Read bio →
 
-## Christopher Hansen
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with a background in long-term care and complex psychiatric conditions, and a particular interest in LGBTQ+ affirming care.
-
-Care across the lifespan
-Serious mental illness
-Schizophrenia
-LGBTQ+ affirming care
-Languages: English  ·  Read bio →
-
 ## Brenda Ortiz
 MSN, APRN, PMHNP-BC
 
@@ -763,17 +571,6 @@ Culturally responsive care
 Spanish-language care
 Complex medical and emotional needs
 Languages: English · Spanish  ·  Read bio →
-
-## Heley Vannessa Erdao Bayot
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with nearly a decade in nursing, focused on children, adolescents, autism and ADHD, with family-centered care.
-
-Children and adolescents
-Autism
-ADHD
-Anxiety
-Languages: English  ·  Read bio →
 
 DF
 
@@ -854,17 +651,6 @@ Bipolar disorder
 ADHD
 Languages: English · Spanish  ·  Read bio →
 
-## Christopher Hansen
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with a background in long-term care and complex psychiatric conditions, and a particular interest in LGBTQ+ affirming care.
-
-Care across the lifespan
-Serious mental illness
-Schizophrenia
-LGBTQ+ affirming care
-Languages: English  ·  Read bio →
-
 ## Brenda Ortiz
 MSN, APRN, PMHNP-BC
 
@@ -875,17 +661,6 @@ Culturally responsive care
 Spanish-language care
 Complex medical and emotional needs
 Languages: English · Spanish  ·  Read bio →
-
-## Heley Vannessa Erdao Bayot
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with nearly a decade in nursing, focused on children, adolescents, autism and ADHD, with family-centered care.
-
-Children and adolescents
-Autism
-ADHD
-Anxiety
-Languages: English  ·  Read bio →
 
 DF
 
@@ -966,17 +741,6 @@ Bipolar disorder
 ADHD
 Languages: English · Spanish  ·  Read bio →
 
-## Heley Vannessa Erdao Bayot
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with nearly a decade in nursing, focused on children, adolescents, autism and ADHD, with family-centered care.
-
-Children and adolescents
-Autism
-ADHD
-Anxiety
-Languages: English  ·  Read bio →
-
 Your First Step
 
 ## Begin your journey toward emotional wellness today
@@ -1042,17 +806,6 @@ Depression
 Bipolar disorder
 ADHD
 Languages: English · Spanish  ·  Read bio →
-
-## Heley Vannessa Erdao Bayot
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with nearly a decade in nursing, focused on children, adolescents, autism and ADHD, with family-centered care.
-
-Children and adolescents
-Autism
-ADHD
-Anxiety
-Languages: English  ·  Read bio →
 
 Your First Step
 
@@ -1223,17 +976,6 @@ Providers
 
 ## Who you may see
 
-## Heley Vannessa Erdao Bayot
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with nearly a decade in nursing, focused on children, adolescents, autism and ADHD, with family-centered care.
-
-Children and adolescents
-Autism
-ADHD
-Anxiety
-Languages: English  ·  Read bio →
-
 ## Michelle Cuevas-Romero
 MSN, APRN, PMHNP-BC
 
@@ -1309,17 +1051,6 @@ Services, availability and age ranges can change. Please contact our office at 7
 Providers
 
 ## Who you may see
-
-## Heley Vannessa Erdao Bayot
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with nearly a decade in nursing, focused on children, adolescents, autism and ADHD, with family-centered care.
-
-Children and adolescents
-Autism
-ADHD
-Anxiety
-Languages: English  ·  Read bio →
 
 ## Michelle Cuevas-Romero
 MSN, APRN, PMHNP-BC
@@ -1569,17 +1300,6 @@ Bipolar disorder
 ADHD
 Languages: English · Spanish  ·  Read bio →
 
-## Christopher Hansen
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with a background in long-term care and complex psychiatric conditions, and a particular interest in LGBTQ+ affirming care.
-
-Care across the lifespan
-Serious mental illness
-Schizophrenia
-LGBTQ+ affirming care
-Languages: English  ·  Read bio →
-
 ## Brenda Ortiz
 MSN, APRN, PMHNP-BC
 
@@ -1590,17 +1310,6 @@ Culturally responsive care
 Spanish-language care
 Complex medical and emotional needs
 Languages: English · Spanish  ·  Read bio →
-
-## Heley Vannessa Erdao Bayot
-MSN, APRN, PMHNP-BC
-
-Board-certified PMHNP with nearly a decade in nursing, focused on children, adolescents, autism and ADHD, with family-centered care.
-
-Children and adolescents
-Autism
-ADHD
-Anxiety
-Languages: English  ·  Read bio →
 
 DF
 

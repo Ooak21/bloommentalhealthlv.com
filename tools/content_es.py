@@ -175,7 +175,7 @@ ES = {
     "We are guided by compassion, trust, respect, confidentiality, and a commitment to providing patient-centered mental health care.": "Nos guían la compasión, la confianza, el respeto, la confidencialidad y el compromiso de brindar atención de salud mental centrada en el paciente.",
     "A team that believes in": "Un equipo que cree en",
     "meeting people where they are": "acompañar a las personas donde estén",
-    "Six board-certified psychiatric mental health nurse practitioners, several of them nursing educators, with backgrounds in critical care, long-term care, pediatrics and substance use treatment.": "Seis enfermeros practicantes de salud mental psiquiátrica certificados, varios de ellos educadores de enfermería, con experiencia en cuidados intensivos, cuidados a largo plazo, pediatría y tratamiento del consumo de sustancias.",
+    "Three board-certified psychiatric mental health nurse practitioners, several of them nursing educators, with backgrounds in critical care, pediatrics and substance use treatment.": "Tres enfermeros practicantes de salud mental psiquiátrica certificados, varios de ellos educadores de enfermería, con experiencia en cuidados intensivos, pediatría y tratamiento del consumo de sustancias.",
     "Meet the Team": "Conozca al equipo",
     "Breadcrumb": "Ruta de navegación",  # aria-label
     "The coffee and tea bar in the Bloom Mental Health office": "La barra de café y té en la oficina de Bloom Mental Health",  # alt
@@ -211,14 +211,8 @@ ES = {
     "Substance Use & MAT": "Consumo de sustancias y MAT",
     "Biography": "Biografía",  # aria-label
 
-    # ---- /providers/christopher-hansen/
     "Psychiatric Mental Health Nurse Practitioner": "Enfermero(a) practicante de salud mental psiquiátrica",
     "Patient education": "Educación del paciente",
-    "Christopher Hansen is a board-certified Psychiatric Mental Health Nurse Practitioner with a diverse background in nursing and behavioral healthcare. He began his nursing career in 2021, gaining extensive experience in long-term care and working with individuals living with complex psychiatric conditions, including schizophrenia and other serious mental health disorders.": "Christopher Hansen es un enfermero practicante de salud mental psiquiátrica certificado con una trayectoria diversa en enfermería y atención de salud conductual. Comenzó su carrera de enfermería en 2021 y adquirió amplia experiencia en cuidados a largo plazo y en el trabajo con personas que viven con condiciones psiquiátricas complejas, como la esquizofrenia y otros trastornos graves de salud mental.",
-    "As a PMHNP-BC, Christopher provides psychiatric care across the lifespan and is passionate about delivering individualized, compassionate, and inclusive mental health services. He has a particular interest in supporting members of the LGBTQ+ community and strives to create a welcoming, affirming, and judgment-free environment where every patient feels respected and comfortable being themselves.": "Como PMHNP-BC, Christopher brinda atención psiquiátrica en todas las etapas de la vida y le apasiona ofrecer servicios de salud mental individualizados, compasivos e inclusivos. Tiene un interés particular en apoyar a los miembros de la comunidad LGBTQ+ y se esfuerza por crear un ambiente acogedor, afirmativo y libre de juicios donde cada paciente se sienta respetado y cómodo siendo quien es.",
-    "Christopher is also passionate about patient education and believes that understanding one's mental health is an important part of treatment. He takes the time to help patients better understand their diagnoses, medications, treatment options, and overall wellness so they can feel informed and actively involved in decisions about their care.": "A Christopher también le apasiona la educación del paciente y cree que comprender la propia salud mental es una parte importante del tratamiento. Se toma el tiempo para ayudar a los pacientes a entender mejor sus diagnósticos, medicamentos, opciones de tratamiento y bienestar general, para que se sientan informados y participen activamente en las decisiones sobre su atención.",
-    "His commitment to mental health extends beyond the clinical setting through his involvement with nonprofit organizations and community outreach initiatives. Christopher believes in meeting people where they are, helping bridge gaps in mental healthcare, and connecting underserved individuals with the support and resources they need.": "Su compromiso con la salud mental va más allá del entorno clínico, a través de su participación en organizaciones sin fines de lucro e iniciativas de alcance comunitario. Christopher cree en acompañar a las personas donde estén, ayudar a cerrar brechas en la atención de salud mental y conectar a personas desatendidas con el apoyo y los recursos que necesitan.",
-    "Above all, Christopher strives to ensure that each patient is treated as an individual, not simply a diagnosis, and receives care that reflects their unique needs, experiences, identity, and goals.": "Sobre todo, Christopher se esfuerza por que cada paciente sea tratado como un individuo, no solo como un diagnóstico, y reciba una atención que refleje sus necesidades, experiencias, identidad y metas.",
 
     # ---- /providers/brenda-ortiz/
     "Brenda Ortiz is a board-certified Psychiatric Mental Health Nurse Practitioner with an extensive nursing background. She began her nursing career in 2018, gaining valuable experience in critical care as an ICU nurse, where she developed a strong foundation in caring for individuals with complex medical and emotional needs.": "Brenda Ortiz es una enfermera practicante de salud mental psiquiátrica certificada con una amplia trayectoria en enfermería. Comenzó su carrera de enfermería en 2018 y adquirió valiosa experiencia en cuidados intensivos como enfermera de UCI, donde desarrolló una base sólida en el cuidado de personas con necesidades médicas y emocionales complejas.",
@@ -227,13 +221,7 @@ ES = {
     "Brenda is also passionate about education and has experience teaching and mentoring nursing students throughout her career. She strives to empower both her patients and future healthcare professionals through education, compassion, and understanding.": "A Brenda también le apasiona la educación y tiene experiencia enseñando y orientando a estudiantes de enfermería a lo largo de su carrera. Se esfuerza por empoderar tanto a sus pacientes como a los futuros profesionales de la salud mediante la educación, la compasión y la comprensión.",
     "Above all, Brenda believes in meeting patients where they are and creating a welcoming, respectful, and judgment-free environment where every individual feels heard, valued, and actively involved in their care.": "Sobre todo, Brenda cree en acompañar a los pacientes donde estén y crear un ambiente acogedor, respetuoso y libre de juicios donde cada persona se sienta escuchada, valorada y participe activamente en su atención.",
 
-    # ---- /providers/heley-bayot/
     "Family-centered care": "Atención centrada en la familia",
-    "Heley Vannessa Erdao Bayot is a board-certified Psychiatric Mental Health Nurse Practitioner with an extensive nursing background spanning nearly a decade. She began her nursing career in 2016 and spent much of her clinical career in critical care as an ICU nurse, developing a strong foundation in caring for patients with complex medical and emotional needs.": "Heley Vannessa Erdao Bayot es una enfermera practicante de salud mental psiquiátrica certificada con una amplia trayectoria en enfermería de casi una década. Comenzó su carrera de enfermería en 2016 y pasó gran parte de su carrera clínica en cuidados intensivos como enfermera de UCI, donde desarrolló una base sólida en el cuidado de pacientes con necesidades médicas y emocionales complejas.",
-    "As a PMHNP-BC, Heley provides psychiatric care across the lifespan, with a special interest in working with children, adolescents, and individuals with developmental and behavioral health needs. Her areas of focus include autism spectrum disorder, ADHD, anxiety, depression, and other psychiatric conditions affecting children and adults.": "Como PMHNP-BC, Heley brinda atención psiquiátrica en todas las etapas de la vida, con un interés especial en trabajar con niños, adolescentes y personas con necesidades del desarrollo y de salud conductual. Sus áreas de enfoque incluyen el trastorno del espectro autista, el TDAH, la ansiedad, la depresión y otras condiciones psiquiátricas que afectan a niños y adultos.",
-    "In addition to her clinical practice, Heley has dedicated many years to nursing education, teaching and mentoring nursing students as they develop their clinical knowledge, skills, and confidence.": "Además de su práctica clínica, Heley ha dedicado muchos años a la educación en enfermería, enseñando y orientando a estudiantes de enfermería mientras desarrollan sus conocimientos clínicos, sus habilidades y su confianza.",
-    "Heley believes in providing compassionate, individualized, and family-centered care. She strives to create a supportive environment where patients and families feel heard, respected, and actively involved in their treatment.": "Heley cree en brindar una atención compasiva, individualizada y centrada en la familia. Se esfuerza por crear un ambiente de apoyo donde los pacientes y sus familias se sientan escuchados, respetados y participen activamente en su tratamiento.",
-    "Care Heley provides": "Atención que ofrece Heley",
 
     # ---- /providers/daniel-fite/
     "Daniel Hunter Fite is a board-certified Psychiatric Mental Health Nurse Practitioner with a diverse background in nursing and behavioral healthcare. Since beginning his nursing career in 2023, Daniel has gained experience working with pediatric patients and individuals affected by mental health and substance use disorders.": "Daniel Hunter Fite es un enfermero practicante de salud mental psiquiátrica certificado con una trayectoria diversa en enfermería y atención de salud conductual. Desde que comenzó su carrera de enfermería en 2023, Daniel ha adquirido experiencia trabajando con pacientes pediátricos y con personas afectadas por trastornos de salud mental y por consumo de sustancias.",
@@ -243,9 +231,6 @@ ES = {
     "Above all, Daniel believes that every patient's journey is unique. He is committed to meeting individuals where they are and providing personalized care that considers the whole person, not simply a diagnosis.": "Sobre todo, Daniel cree que el camino de cada paciente es único. Está comprometido a acompañar a las personas donde estén y brindar una atención personalizada que considere a la persona en su totalidad, no solo un diagnóstico.",
     "Care Daniel provides": "Atención que ofrece Daniel",
 
-    # ---- /providers/kanittha-thanangamsuwan/
-    "Kanittha Thanangamsuwan, MSN, APRN, PMHNP-BC, is a board-certified Psychiatric Mental Health Nurse Practitioner at Bloom Mental Health in Las Vegas.": "Kanittha Thanangamsuwan, MSN, APRN, PMHNP-BC, es enfermera practicante de salud mental psiquiátrica certificada en Bloom Mental Health en Las Vegas.",
-    "A full biography is coming soon. To ask about scheduling with Kanittha, call the office or request an appointment online.": "Su biografía completa estará disponible próximamente. Para preguntar sobre citas con Kanittha, llame a la oficina o solicite una cita en línea.",
 
     # ---- /services/
     "From a first evaluation to long-term medication management, therapy and intensive outpatient support, in the office or by telehealth.": "Desde una primera evaluación hasta el manejo de medicamentos a largo plazo, terapia y apoyo ambulatorio intensivo, en la oficina o por telesalud.",
@@ -636,7 +621,6 @@ SAME = [
     "2450 Chandler Ave Ste 1, Las Vegas, NV 89120",
     "Aetna",
     "Alignment",
-    "Bayot",
     "Bloom",
     "Bloom Mental Health",
     "Brenda",
@@ -645,32 +629,18 @@ SAME = [
     "Brenda Ortiz, MSN, APRN, PMHNP-BC | Bloom Mental Health, Las Vegas",
     "CareSource",
     "Carelon (BCBS)",
-    "Christopher",
-    "Christopher Hansen",
-    "Christopher Hansen, MSN, APRN, PMHNP-BC",
-    "Christopher Hansen, MSN, APRN, PMHNP-BC | Bloom Mental Health, Las Vegas",
     "Cuevas-Romero",
     "Culinary Health Fund",
     "DF",
     "Daniel",
     "Daniel Hunter Fite",
     "Daniel Hunter Fite, MSN, APRN, PMHNP-BC | Bloom Mental Health, Las Vegas",
-    "Erdao",
     "Evernorth (Cigna)",
     "Fax",
     "Fax: 702-357-5249",
     "Fite",
     "HELP",
-    "Hansen",
-    "Heley",
-    "Heley Vannessa Erdao Bayot",
-    "Heley Vannessa Erdao Bayot, MSN, APRN, PMHNP-BC",
-    "Heley Vannessa Erdao Bayot, MSN, APRN, PMHNP-BC | Bloom Mental Health, Las Vegas",
     "Hunter",
-    "Kanittha",
-    "Kanittha Thanangamsuwan",
-    "Kanittha Thanangamsuwan, MSN, APRN, PMHNP-BC",
-    "Kanittha Thanangamsuwan, MSN, APRN, PMHNP-BC | Bloom Mental Health, Las Vegas",
     "Las Vegas, NV 89120",
     "MSN, APRN, PMHNP-BC",
     "Medicaid FFS",
@@ -685,10 +655,8 @@ SAME = [
     "STOP",
     "Sierra Health and Life HPN",
     "SilverSummit",
-    "Thanangamsuwan",
     "UHC / Optum",
     "UMR",
-    "Vannessa",
     "info@bloommentalhealthlv.com",
     "¿Hablan español?",
 ]
@@ -697,11 +665,8 @@ SAME = [
 _ENF_M = "Enfermero practicante de salud mental psiquiátrica"
 _ENF_F = "Enfermera practicante de salud mental psiquiátrica"
 ES_SCOPED = {
-    "/providers/christopher-hansen/|Psychiatric Mental Health Nurse Practitioner": _ENF_M,
     "/providers/daniel-fite/|Psychiatric Mental Health Nurse Practitioner": _ENF_M,
     "/providers/brenda-ortiz/|Psychiatric Mental Health Nurse Practitioner": _ENF_F,
-    "/providers/heley-bayot/|Psychiatric Mental Health Nurse Practitioner": _ENF_F,
-    "/providers/kanittha-thanangamsuwan/|Psychiatric Mental Health Nurse Practitioner": _ENF_F,
     # <h1>Bloom Mental Health <em>text messages</em></h1> reads backwards in Spanish
     "/sms/ h1|Bloom Mental Health": "Mensajes de texto de",
     "/sms/ h1|text messages": "Bloom Mental Health",

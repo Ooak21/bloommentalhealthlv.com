@@ -57,8 +57,6 @@ SCENES = {
 # ---------------------------------------------------------------- providers
 # Order = Michelle's email order. Headshots: assets/team/<slug>.webp from Michelle's Drive "Marketing Materials" (shared 9/21),
 # cropped 4:5; a provider with no file keeps the monogram (Daniel: no headshot in the folder yet).
-# Kanittha Thanangamsuwan: name, credentials and NPI from her business card + Michelle's 9/9 NPI list. No bio sent yet
-# (Luis 9/27: list her with what we have, update when it arrives). No languages/focus/services are claimed for her.
 PROVIDERS = [
     {
         "slug": "michelle-cuevas-romero", "name": "Michelle Cuevas-Romero", "creds": "MSN, APRN, PMHNP-BC",
@@ -78,20 +76,7 @@ PROVIDERS = [
             "At Bloom Mental Health, Michelle's goal is to create a welcoming, inclusive, and judgment-free environment where patients can feel comfortable being themselves. She believes everyone deserves to be treated with dignity, kindness, and respect, and to have a provider who genuinely listens.",
         ],
     },
-    {
-        "slug": "christopher-hansen", "name": "Christopher Hansen", "creds": "MSN, APRN, PMHNP-BC",
-        "role": "Psychiatric Mental Health Nurse Practitioner", "npi": "1386344976", "initials": "CH",
-        "languages": ["English"],
-        "focus": ["Care across the lifespan", "Serious mental illness", "Schizophrenia", "LGBTQ+ affirming care", "Patient education"],
-        "short": "Board-certified PMHNP with a background in long-term care and complex psychiatric conditions, and a particular interest in LGBTQ+ affirming care.",
-        "bio": [
-            "Christopher Hansen is a board-certified Psychiatric Mental Health Nurse Practitioner with a diverse background in nursing and behavioral healthcare. He began his nursing career in 2021, gaining extensive experience in long-term care and working with individuals living with complex psychiatric conditions, including schizophrenia and other serious mental health disorders.",
-            "As a PMHNP-BC, Christopher provides psychiatric care across the lifespan and is passionate about delivering individualized, compassionate, and inclusive mental health services. He has a particular interest in supporting members of the LGBTQ+ community and strives to create a welcoming, affirming, and judgment-free environment where every patient feels respected and comfortable being themselves.",
-            "Christopher is also passionate about patient education and believes that understanding one's mental health is an important part of treatment. He takes the time to help patients better understand their diagnoses, medications, treatment options, and overall wellness so they can feel informed and actively involved in decisions about their care.",
-            "His commitment to mental health extends beyond the clinical setting through his involvement with nonprofit organizations and community outreach initiatives. Christopher believes in meeting people where they are, helping bridge gaps in mental healthcare, and connecting underserved individuals with the support and resources they need.",
-            "Above all, Christopher strives to ensure that each patient is treated as an individual, not simply a diagnosis, and receives care that reflects their unique needs, experiences, identity, and goals.",
-        ],
-    },
+
     {
         "slug": "brenda-ortiz", "name": "Brenda Ortiz", "creds": "MSN, APRN, PMHNP-BC",
         "role": "Psychiatric Mental Health Nurse Practitioner", "npi": "1265263370", "initials": "BO",
@@ -106,19 +91,7 @@ PROVIDERS = [
             "Above all, Brenda believes in meeting patients where they are and creating a welcoming, respectful, and judgment-free environment where every individual feels heard, valued, and actively involved in their care.",
         ],
     },
-    {
-        "slug": "heley-bayot", "name": "Heley Vannessa Erdao Bayot", "creds": "MSN, APRN, PMHNP-BC",
-        "role": "Psychiatric Mental Health Nurse Practitioner", "npi": "1437040615", "initials": "HB",
-        "languages": ["English"],
-        "focus": ["Children and adolescents", "Autism", "ADHD", "Anxiety", "Depression", "Family-centered care"],
-        "short": "Board-certified PMHNP with nearly a decade in nursing, focused on children, adolescents, autism and ADHD, with family-centered care.",
-        "bio": [
-            "Heley Vannessa Erdao Bayot is a board-certified Psychiatric Mental Health Nurse Practitioner with an extensive nursing background spanning nearly a decade. She began her nursing career in 2016 and spent much of her clinical career in critical care as an ICU nurse, developing a strong foundation in caring for patients with complex medical and emotional needs.",
-            "As a PMHNP-BC, Heley provides psychiatric care across the lifespan, with a special interest in working with children, adolescents, and individuals with developmental and behavioral health needs. Her areas of focus include autism spectrum disorder, ADHD, anxiety, depression, and other psychiatric conditions affecting children and adults.",
-            "In addition to her clinical practice, Heley has dedicated many years to nursing education, teaching and mentoring nursing students as they develop their clinical knowledge, skills, and confidence.",
-            "Heley believes in providing compassionate, individualized, and family-centered care. She strives to create a supportive environment where patients and families feel heard, respected, and actively involved in their treatment.",
-        ],
-    },
+
     {
         "slug": "daniel-fite", "name": "Daniel Hunter Fite", "creds": "MSN, APRN, PMHNP-BC",
         "role": "Psychiatric Mental Health Nurse Practitioner", "npi": "1164363271", "initials": "DF",
@@ -132,21 +105,12 @@ PROVIDERS = [
             "His passion for education also extends to the next generation of healthcare professionals. As a nursing instructor, Daniel teaches and mentors nursing students, emphasizing clinical knowledge, compassion, and patient-centered care.",
             "Above all, Daniel believes that every patient's journey is unique. He is committed to meeting individuals where they are and providing personalized care that considers the whole person, not simply a diagnosis.",
         ],
-    },    {
-        "slug": "kanittha-thanangamsuwan", "name": "Kanittha Thanangamsuwan", "creds": "MSN, APRN, PMHNP-BC",
-        "role": "Psychiatric Mental Health Nurse Practitioner", "npi": "1831044650", "initials": "KT",
-        "languages": [], "focus": [], "bio_pending": True,
-        "short": "Board-certified Psychiatric Mental Health Nurse Practitioner at Bloom Mental Health. Full bio coming soon.",
-        "bio": [
-            "Kanittha Thanangamsuwan, MSN, APRN, PMHNP-BC, is a board-certified Psychiatric Mental Health Nurse Practitioner at Bloom Mental Health in Las Vegas.",
-            "A full biography is coming soon. To ask about scheduling with Kanittha, call the office or request an appointment online.",
-        ],
     },
 ]
 
 # ---------------------------------------------------------------- services
 # "short" = the packet's own one-line description. The body copy expands it without adding claims about the practice.
-# Services "all providers" = the providers with a full bio. Kanittha is not attached to any service until her bio says what she does.
+# Services "all providers" = the providers with a full bio.
 ALL = [p["slug"] for p in PROVIDERS if not p.get("bio_pending")]
 SERVICES = [
     {
@@ -183,7 +147,7 @@ SERVICES = [
             "We see children, adolescents and adults, and we involve parents and families when the patient is young.",
         ],
         "helps": ["Possible ADHD symptoms affecting school, work, relationships, or daily organization", "Adults who have wondered about ADHD for years", "Children and teens whose teachers or parents have raised attention concerns"],
-        "providers": ["michelle-cuevas-romero", "heley-bayot"],
+        "providers": ["michelle-cuevas-romero"],
     },
     {
         "slug": "anxiety-depression", "name": "Anxiety & Depression Treatment", "scene": "lake-willow", "icon": "waves",
@@ -195,7 +159,7 @@ SERVICES = [
             "Care is available in person and by telehealth, and in English or Spanish.",
         ],
         "helps": ["Excessive worry, panic symptoms, avoidance, sleep disruption, or difficulty functioning", "Persistent low mood, loss of interest, fatigue, sleep or appetite changes, or feelings of worthlessness", "Irritability, mood changes, or a decline in how you are functioning"],
-        "providers": ["michelle-cuevas-romero", "heley-bayot"],
+        "providers": ["michelle-cuevas-romero"],
     },
     {
         "slug": "bipolar-disorder", "name": "Bipolar Disorder Treatment", "scene": "cloud-light", "icon": "waves",
@@ -230,7 +194,7 @@ SERVICES = [
             "Common reasons families reach out include attention concerns, anxiety, low mood, behavior changes and autism-related concerns. Please contact our office to confirm current age ranges.",
         ],
         "helps": ["Attention, mood, anxiety, or behavior concerns at home or school", "Autism-related concerns or co-occurring mental health needs", "A second opinion on a child's diagnosis or medication"],
-        "providers": ["heley-bayot", "michelle-cuevas-romero", "daniel-fite"],
+        "providers": ["michelle-cuevas-romero", "daniel-fite"],
     },
     {
         "slug": "autism", "name": "Autism", "scene": "leaves-light", "icon": "rings",
@@ -241,7 +205,7 @@ SERVICES = [
             "Your provider takes time to understand how the person communicates, what is hard for them and what is going well, and works with the patient and family on a plan that respects who they are.",
         ],
         "helps": ["Social communication differences, repetitive behaviors, sensory sensitivities, or concerns warranting evaluation", "Anxiety, attention, mood, or sleep concerns alongside autism"],
-        "providers": ["heley-bayot", "michelle-cuevas-romero"],
+        "providers": ["michelle-cuevas-romero"],
     },
     {
         "slug": "psychotherapy", "name": "Psychotherapy", "scene": "lake-willow", "icon": "waves",

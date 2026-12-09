@@ -526,7 +526,7 @@ def about():
 
 {scene("lake-willow", '''      <p class="label">Our Providers</p>
       <h2>A team that believes in <em>meeting people where they are</em></h2>
-      <p class="body">Six board-certified psychiatric mental health nurse practitioners, several of them nursing educators, with backgrounds in critical care, long-term care, pediatrics and substance use treatment.</p>
+      <p class="body">Three board-certified psychiatric mental health nurse practitioners, several of them nursing educators, with backgrounds in critical care, pediatrics and substance use treatment.</p>
       <div class="actions"><a class="pill pill-line" href="/providers/">Meet the Team</a></div>''', label="Our providers")}
 
 {begin("ab-begin-title")}'''

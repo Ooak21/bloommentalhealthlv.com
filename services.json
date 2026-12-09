@@ -126,22 +126,6 @@
       "url": "https://bloommentalhealthlv.com/providers/michelle-cuevas-romero/"
     },
     {
-      "name": "Christopher Hansen",
-      "credentials": "MSN, APRN, PMHNP-BC",
-      "npi": "1386344976",
-      "languages": [
-        "English"
-      ],
-      "focus": [
-        "Care across the lifespan",
-        "Serious mental illness",
-        "Schizophrenia",
-        "LGBTQ+ affirming care",
-        "Patient education"
-      ],
-      "url": "https://bloommentalhealthlv.com/providers/christopher-hansen/"
-    },
-    {
       "name": "Brenda Ortiz",
       "credentials": "MSN, APRN, PMHNP-BC",
       "npi": "1265263370",
@@ -158,23 +142,6 @@
       "url": "https://bloommentalhealthlv.com/providers/brenda-ortiz/"
     },
     {
-      "name": "Heley Vannessa Erdao Bayot",
-      "credentials": "MSN, APRN, PMHNP-BC",
-      "npi": "1437040615",
-      "languages": [
-        "English"
-      ],
-      "focus": [
-        "Children and adolescents",
-        "Autism",
-        "ADHD",
-        "Anxiety",
-        "Depression",
-        "Family-centered care"
-      ],
-      "url": "https://bloommentalhealthlv.com/providers/heley-bayot/"
-    },
-    {
       "name": "Daniel Hunter Fite",
       "credentials": "MSN, APRN, PMHNP-BC",
       "npi": "1164363271",
@@ -189,15 +156,7 @@
         "Patient education"
       ],
       "url": "https://bloommentalhealthlv.com/providers/daniel-fite/"
-    },
-    {
-      "name": "Kanittha Thanangamsuwan",
-      "credentials": "MSN, APRN, PMHNP-BC",
-      "npi": "1831044650",
-      "languages": [],
-      "focus": [],
-      "url": "https://bloommentalhealthlv.com/providers/kanittha-thanangamsuwan/"
     }
   ],
-  "updated": "2026-10-17"
+  "updated": "2026-12-09"
 }
